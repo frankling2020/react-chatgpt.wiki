@@ -15,6 +15,8 @@ Examples of pre-compiled languages include C, C++, Rust, Go, and Fortran. The ad
       * Automatic Batching & Incremental Rendering
       * Following in the steps of [Flux](https://facebookarchive.github.io/flux), [CQRS](https://martinfowler.com/bliki/CQRS.html), and [Event Sourcing](https://martinfowler.com/eaaDev/EventSourcing.html), Redux attempts to make state mutations predictable by imposing certain restrictions on how and when updates can happen. These restrictions are reflected in the [three principles](https://redux.js.org/understanding/thinking-in-redux/three-principles) of Redux.
  * DOM and BOM
+    * The Document Object Model (DOM) is a programming interface for web documents. It represents the page so that programs can change the document structure, style, and content. 
+    * The Browser Object Model (BOM) is a larger representation of everything provided by the browser, including the DOM, but also other things like the window object, navigator, history, location, and more. The BOM provides objects that expose browser functionality and web page environment that is not directly related to the document content but rather to the environment in which the document exists.
  * Prototype
  * Inheritance
    * Parasitic Combination Inheritance
@@ -42,4 +44,6 @@ Examples of pre-compiled languages include C, C++, Rust, Go, and Fortran. The ad
      - This algorithm reduces the definition of "an object is no longer needed" to "an object is unreachable". This algorithm assumes the knowledge of a set of objects called roots. In JavaScript, the root is the global object. Periodically, the garbage collector will start from these roots, find all objects that are referenced from these roots, then all objects referenced from these, etc. Starting from the roots, the garbage collector will thus find all reachable objects and collect all non-reachable objects.
 
 
-[Reference to MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+### Reference
+* [Javascript MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+* [React](https://legacy.reactjs.org/docs/faq-internals.html)

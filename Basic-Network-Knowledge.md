@@ -20,6 +20,7 @@
 #### epoll
 * Concept: epoll is a more scalable and efficient alternative to select and poll for multiplexed I/O in Linux.
 * Important for handling large numbers of concurrent connections and events in high-performance server applications.
+* [Refer to this](https://cloud.tencent.com/developer/article/1805838)
 ### Software Interruption
 * Concept: A software interrupt is requested by the processor itself upon executing particular instructions or when certain conditions are met. Every software interrupt signal is associated with a particular interrupt handler.
 * Edge-triggered vs. Level-triggered: once vs. rolling
